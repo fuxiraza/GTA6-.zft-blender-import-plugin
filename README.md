@@ -1,0 +1,1 @@
+# GTA6-.zft-blender-import-plugin
